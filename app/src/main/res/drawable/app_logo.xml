@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"/>
+
+    <!-- Magnifying glass handle -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+
+    <!-- Magnifying glass circle -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M54,54m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"/>
+
+    <!-- News lines -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M44,44h20v2h-20z"/>
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M44,48h20v2h-20z"/>
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M44,52h20v2h-20z"/>
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M44,56h20v2h-20z"/>
+
+    <!-- Magnifying glass handle -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M74,74l8,8l-4,4l-8,-8z"/>
+
+</vector> 
